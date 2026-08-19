@@ -1,0 +1,23 @@
+# Curated, pip-installable dependency set for running the core Rhythm-SNN
+# training tasks (PS-MNIST, S-MNIST, ECG, SHD, PTB) on CPU in a Cloud Agent.
+#
+# The repository's top-level requirements.txt is a full conda environment
+# freeze that pins packages via local conda build paths (e.g.
+# "@ file:///croot/..."), so it cannot be installed with pip. This file keeps
+# the versions that matter for the SNN training scripts and drops the
+# conda-only and task-specific/neuromorphic extras (braincog, spikingjelly,
+# tonic, dv, expelliarmus, ...) that are not needed for the core tasks.
+#
+# torch/torchvision/torchaudio are installed separately from the PyTorch CPU
+# wheel index inside install.sh.
+
+numpy==1.23.5
+scipy==1.10.1
+scikit-learn==1.3.2
+matplotlib==3.7.2
+pandas==2.0.3
+seaborn==0.13.1
+tqdm==4.66.1
+h5py==3.10.0
+tables==3.8.0
+tensorboard==2.14.0
