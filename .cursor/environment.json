@@ -1,0 +1,4 @@
+{
+  "name": "Rhythm-SNN",
+  "install": "bash .cursor/install.sh"
+}
